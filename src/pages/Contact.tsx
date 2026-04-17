@@ -57,7 +57,7 @@ export default function Contact() {
             {/* Contact Info */}
             <div className="lg:sticky lg:top-40">
               <p className="text-[10px] font-bold tracking-[0.3em] text-sage uppercase mb-4">Get in Touch</p>
-              <h1 className="text-4xl md:text-7xl font-serif mb-12 text-ink">당신의 이야기를 <br /> 들려주세요</h1>
+              <h1 className="text-3xl md:text-5xl font-serif mb-12 text-ink">당신의 이야기를 <br /> 들려주세요</h1>
               <p className="text-lg text-ink/60 font-light mb-16 max-w-md leading-relaxed">
                 출판 컨설팅부터 디자인 의뢰, 워크숍 문의까지 
                 당신의 소중한 이야기를 기다립니다. 모든 문의는 24시간 이내에 정성을 담아 답변 드립니다.

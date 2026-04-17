@@ -8,7 +8,7 @@ const journalEntries = [
     id: 1,
     date: '2026. 04. 12',
     author: 'Design Team',
-    title: '여백의 미학: 단순함이 주는 완전함',
+    title: '여백의 미학: <br /> 단순함이 주는 완전함',
     excerpt: '미니멀리즘 디자인이 단순히 비워내는 것이 아닌, 본질에 집중하게 만드는 과정임을 탐구합니다.',
     category: 'Design Philosophy',
     image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=1000'
@@ -17,16 +17,16 @@ const journalEntries = [
     id: 2,
     date: '2026. 03. 28',
     author: 'Chief Editor',
-    title: '당신의 이야기가 책이 되기까지',
+    title: '당신의 이야기가 <br /> 책이 되기까지',
     excerpt: '첫 원고를 마주하는 설렘부터 완성된 책의 향기를 맡는 순간까지, 전체 출판 과정을 되돌아봅니다.',
     category: 'Publishing Story',
-    image: 'https://images.unsplash.com/photo-1517842644237-48836330b6e6?auto=format&fit=crop&q=80&w=1000'
+    image: 'https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&q=80&w=1000'
   },
   {
     id: 3,
     date: '2026. 03. 15',
     author: 'Marketing Lead',
-    title: '진심은 어떻게 전달되는가',
+    title: '진심은 <br /> 어떻게 전달되는가',
     excerpt: '화려한 수식어보다 솔직한 기록이 독자의 마음을 움직이는 힘에 대해 마케팅적 관점에서 논합니다.',
     category: 'Insight',
     image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&q=80&w=1000'
@@ -69,9 +69,10 @@ export default function Journal() {
                     <span className="text-[10px] text-ink/40 font-medium tracking-wide">{entry.date}</span>
                   </div>
                   
-                  <h2 className="text-3xl md:text-4xl font-serif mb-6 hover:text-terracotta transition-colors cursor-pointer leading-tight text-ink">
-                    {entry.title}
-                  </h2>
+                  <h2 
+                    className="text-3xl md:text-4xl font-serif mb-6 hover:text-terracotta transition-colors cursor-pointer leading-tight text-ink"
+                    dangerouslySetInnerHTML={{ __html: entry.title }}
+                  />
                   
                   <p className="text-ink/60 font-light leading-relaxed text-lg mb-10">
                     {entry.excerpt}

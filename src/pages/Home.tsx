@@ -31,7 +31,7 @@ export default function Home() {
           className="absolute inset-0 z-0"
         >
           <img 
-            src="https://images.unsplash.com/photo-1517842644237-48836330b6e6?auto=format&fit=crop&q=80&w=2070" 
+            src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=2070" 
             alt="Minimal paper texture" 
             className="w-full h-full object-cover opacity-30 grayscale"
             referrerPolicy="no-referrer"
@@ -123,7 +123,7 @@ export default function Home() {
         <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
           <div className="max-w-xl">
             <p className="text-[10px] font-bold tracking-[0.3em] text-terracotta mb-4 uppercase">Selected Work</p>
-            <h2 className="text-4xl md:text-5xl font-serif">시각적 영감의 조각들</h2>
+            <h2 className="text-2xl md:text-4xl font-serif">시각적 영감의 갤러리</h2>
           </div>
           <Link to="/portfolio" className="text-xs font-bold uppercase tracking-widest border-b border-ink/10 pb-2 hover:text-sage transition-colors">
             View All Projects
@@ -176,8 +176,8 @@ export default function Home() {
           
           <div className="relative z-10">
             <p className="text-[10px] font-bold tracking-[0.3em] text-sage mb-6 uppercase">Healing Workshop</p>
-            <h2 className="text-4xl md:text-6xl font-serif mb-8 leading-[1.1]">
-              마음치유 워크숍: <br /> 나를 찾는 시간
+            <h2 className="text-3xl md:text-5xl font-serif mb-8 leading-tight">
+              마음 치유 워크숍 : <br /> <span className="text-2xl md:text-4xl">나를 찾는 시간</span>
             </h2>
             <p className="text-bg/60 font-light text-lg mb-12 leading-relaxed">
               분주한 소음에서 벗어나 고요한 숲을 걷듯, <br />

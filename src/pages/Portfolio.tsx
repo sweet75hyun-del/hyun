@@ -8,8 +8,8 @@ const categories = ['All', 'Book Design', 'Branding', 'Exhibition'];
 const projects = [
   { id: 1, title: '고요의 기록', category: 'Book Design', image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=1000' },
   { id: 2, title: '마음의 정원', category: 'Branding', image: 'https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&q=80&w=1000' },
-  { id: 3, title: '달빛 조각', category: 'Book Design', image: 'https://images.unsplash.com/photo-1516962080544-eac6958937a1?auto=format&fit=crop&q=80&w=1000' },
-  { id: 4, title: '숨의 숲', category: 'Exhibition', image: 'https://images.unsplash.com/photo-1513519245088-0e12902e35ca?auto=format&fit=crop&q=80&w=1000' },
+  { id: 3, title: '달빛 조각', category: 'Book Design', image: 'https://images.unsplash.com/photo-1502481851512-e9e2529bbbf9?auto=format&fit=crop&q=80&w=1000' },
+  { id: 4, title: '숨의 숲', category: 'Exhibition', image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=1000' },
   { id: 5, title: '사유의 시간', category: 'Branding', image: 'https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&q=80&w=1000' },
   { id: 6, title: '바람의 노래', category: 'Book Design', image: 'https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&q=80&w=1000' },
 ];
@@ -28,7 +28,7 @@ export default function Portfolio() {
           <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-20 border-b border-ink/5 pb-10">
             <div className="max-w-xl">
               <p className="text-[10px] font-bold tracking-[0.3em] text-terracotta uppercase mb-4">Portfolio</p>
-              <h1 className="text-4xl md:text-6xl font-serif text-ink">시각적 영감의 갤러리</h1>
+              <h1 className="text-3xl md:text-5xl font-serif text-ink">시각적 영감의 갤러리</h1>
             </div>
             
             <div className="flex flex-wrap gap-6">

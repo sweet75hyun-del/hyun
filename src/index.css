@@ -13,15 +13,22 @@
   
   --shadow-organic: 0 4px 15px rgba(0, 0, 0, 0.02);
   --border-radius-minimal: 4px;
+
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.02em;
 }
 
 @layer base {
   body {
-    @apply bg-bg text-ink font-sans antialiased;
+    @apply bg-bg text-ink font-sans antialiased text-[14px] tracking-tight;
   }
   
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-serif;
+  h1 {
+    @apply font-serif tracking-tighter;
+  }
+
+  h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight;
   }
 
   /* Shared button style from design */
