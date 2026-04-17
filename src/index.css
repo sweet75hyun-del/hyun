@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-bg: #F9F8F6;
+  --color-sand: #E6D5C9;
+  --color-sage: #829460;
+  --color-terracotta: #D1907B;
+  --color-ink: #333333;
+  
+  --shadow-organic: 0 4px 15px rgba(0, 0, 0, 0.02);
+  --border-radius-minimal: 4px;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  /* Shared button style from design */
+  .btn-cta {
+    @apply bg-sage text-white px-7 py-3.5 rounded-[4px] text-[13px] font-medium transition-all hover:opacity-90 active:scale-95;
+  }
+}
+
+.paper-texture {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.section-padding {
+  @apply py-24 px-10 md:px-16 lg:px-24;
+}
+
+.organic-card {
+  @apply bg-white rounded-[4px] border border-black/3 shadow-[var(--shadow-organic)];
+}
